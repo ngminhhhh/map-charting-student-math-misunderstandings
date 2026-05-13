@@ -1,7 +1,5 @@
 # MAP - Charting Student Math Misunderstandings
 
-A short README for the current NLP baseline used to classify student answers and identify math misconceptions.
-
 ## Goal
 
 This project builds a model for the Kaggle competition **MAP - Charting Student Math Misunderstandings**.
